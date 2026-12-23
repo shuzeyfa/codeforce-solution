@@ -35,10 +35,7 @@ def solve():
             new = summ - minn - i + (i // val) + (minn*val)
             ans = min(ans, new)
             
-            other = i // val
-            if other != val and other != 1:
-                new = summ - minn - i + (i // other) + (minn*other)
-                ans = min(ans, new)
+            
 
     print(ans)
             
